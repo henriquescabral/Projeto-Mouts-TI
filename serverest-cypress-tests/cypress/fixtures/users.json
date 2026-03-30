@@ -1,0 +1,14 @@
+{
+  "adminUser": {
+    "nome": "QA Admin Teste",
+    "email": "qa.admin@teste.com",
+    "password": "teste@123",
+    "administrador": "true"
+  },
+  "regularUser": {
+    "nome": "QA Regular Teste",
+    "email": "qa.regular@teste.com",
+    "password": "teste@123",
+    "administrador": "false"
+  }
+}

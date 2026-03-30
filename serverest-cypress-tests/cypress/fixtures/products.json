@@ -1,0 +1,14 @@
+{
+  "validProduct": {
+    "nome": "Notebook QA Teste",
+    "preco": 2500,
+    "descricao": "Notebook para testes automatizados de QA",
+    "quantidade": 10
+  },
+  "updatedProduct": {
+    "nome": "Notebook QA Teste Editado",
+    "preco": 2999,
+    "descricao": "Notebook editado via teste automatizado",
+    "quantidade": 5
+  }
+}

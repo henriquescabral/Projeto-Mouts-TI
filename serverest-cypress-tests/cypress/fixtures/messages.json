@@ -1,0 +1,21 @@
+{
+  "login": {
+    "success": "Login realizado com sucesso",
+    "invalidCredentials": "Email e/ou senha inválidos",
+    "missingEmail": "email é obrigatório",
+    "missingPassword": "password é obrigatório"
+  },
+  "users": {
+    "created": "Cadastro realizado com sucesso",
+    "deleted": "Registro excluído com sucesso",
+    "duplicateEmail": "Este email já está sendo usado",
+    "notFound": "Usuário não encontrado"
+  },
+  "products": {
+    "created": "Cadastro realizado com sucesso",
+    "deleted": "Registro excluído com sucesso",
+    "duplicateName": "Já existe produto com esse nome",
+    "notFound": "Produto não encontrado",
+    "unauthorized": "Token de acesso ausente, inválido, expirado ou usuário do token não existe mais"
+  }
+}
